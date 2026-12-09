@@ -20,13 +20,33 @@
   --primitive-info-100: #dbeafe;
   --primitive-info-700: #1d4ed8;
 
-  --space-1: 0.25rem; /* 4px */
-  --space-2: 0.5rem; /* 8px */
-  --space-3: 0.75rem; /* 12px */
-  --space-4: 1rem; /* 16px */
-  --space-6: 1.5rem; /* 24px */
-  --space-8: 2rem; /* 32px */
-  --space-12: 3rem; /* 48px */
+  /* Dark Mode */
+  --primitive-neutral-300: #cbd5e1;
+  --primitive-neutral-400: #94a3b8;
+  --primitive-neutral-700: #334155;
+  --primitive-neutral-800: #1e293b;
+  --primitive-neutral-950: #0b1120;
+
+  --primitive-brand-400: #2dd4bf;
+  --primitive-brand-500: #14b8a6;
+  --primitive-brand-950: #042f2e;
+
+  --primitive-success-400: #4ade80;
+  --primitive-success-950: #052e16;
+  --primitive-warning-400: #fbbf24;
+  --primitive-warning-950: #451a03;
+  --primitive-danger-400: #f87171;
+  --primitive-danger-950: #450a0a;
+  --primitive-info-400: #60a5fa;
+  --primitive-info-950: #172554;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
 
   --radius-sm: 6px;
   --radius-md: 12px;
@@ -61,6 +81,36 @@
   --color-status-danger-text: var(--primitive-danger-700);
   --color-status-info-bg: var(--primitive-info-100);
   --color-status-info-text: var(--primitive-info-700);
+}
+
+[data-theme='dark'] {
+  --color-bg-canvas: var(--primitive-neutral-950);
+  --color-bg-surface: var(--primitive-neutral-900);
+  --color-bg-subtle: var(--primitive-neutral-800);
+  --color-bg-brand-subtle: var(--primitive-brand-950);
+
+  --color-text-primary: var(--primitive-neutral-50);
+  --color-text-secondary: var(--primitive-neutral-300);
+  --color-text-muted: var(--primitive-neutral-400);
+  --color-text-on-brand: var(--primitive-brand-950);
+
+  --color-border-default: var(--primitive-neutral-700);
+
+  --color-action-primary: var(--primitive-brand-500);
+  --color-action-primary-hover: var(--primitive-brand-400);
+
+  --color-status-success-bg: var(--primitive-success-950);
+  --color-status-success-text: var(--primitive-success-400);
+  --color-status-warning-bg: var(--primitive-warning-950);
+  --color-status-warning-text: var(--primitive-warning-400);
+  --color-status-danger-bg: var(--primitive-danger-950);
+  --color-status-danger-text: var(--primitive-danger-400);
+  --color-status-info-bg: var(--primitive-info-950);
+  --color-status-info-text: var(--primitive-info-400);
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
 }
 
 @theme inline {
