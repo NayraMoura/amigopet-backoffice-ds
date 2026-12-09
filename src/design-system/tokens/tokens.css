@@ -1,0 +1,100 @@
+:root {
+  --primitive-neutral-0: #ffffff;
+  --primitive-neutral-50: #f8f9fa;
+  --primitive-neutral-100: #f1f5f9;
+  --primitive-neutral-200: #e2e8f0;
+  --primitive-neutral-500: #64748b;
+  --primitive-neutral-600: #475569;
+  --primitive-neutral-900: #111827;
+
+  --primitive-brand-50: #f0fdfa;
+  --primitive-brand-600: #0f5c5c;
+  --primitive-brand-700: #0b4646;
+
+  --primitive-success-100: #dcfce7;
+  --primitive-success-700: #15803d;
+  --primitive-warning-100: #fef3c7;
+  --primitive-warning-700: #b45309;
+  --primitive-danger-100: #fee2e2;
+  --primitive-danger-700: #b91c1c;
+  --primitive-info-100: #dbeafe;
+  --primitive-info-700: #1d4ed8;
+
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px */
+  --space-6: 1.5rem; /* 24px */
+  --space-8: 2rem; /* 32px */
+  --space-12: 3rem; /* 48px */
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px 0 rgb(17 24 39 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(17 24 39 / 0.08);
+  --shadow-lg: 0 10px 15px -3px rgb(17 24 39 / 0.1);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --color-bg-canvas: var(--primitive-neutral-50);
+  --color-bg-surface: var(--primitive-neutral-0);
+  --color-bg-subtle: var(--primitive-neutral-100);
+  --color-bg-brand-subtle: var(--primitive-brand-50);
+
+  --color-text-primary: var(--primitive-neutral-900);
+  --color-text-secondary: var(--primitive-neutral-600);
+  --color-text-muted: var(--primitive-neutral-500);
+  --color-text-on-brand: var(--primitive-neutral-0);
+
+  --color-border-default: var(--primitive-neutral-200);
+
+  --color-action-primary: var(--primitive-brand-600);
+  --color-action-primary-hover: var(--primitive-brand-700);
+
+  --color-status-success-bg: var(--primitive-success-100);
+  --color-status-success-text: var(--primitive-success-700);
+  --color-status-warning-bg: var(--primitive-warning-100);
+  --color-status-warning-text: var(--primitive-warning-700);
+  --color-status-danger-bg: var(--primitive-danger-100);
+  --color-status-danger-text: var(--primitive-danger-700);
+  --color-status-info-bg: var(--primitive-info-100);
+  --color-status-info-text: var(--primitive-info-700);
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+
+  --color-bg-canvas: var(--color-bg-canvas);
+  --color-bg-surface: var(--color-bg-surface);
+  --color-bg-subtle: var(--color-bg-subtle);
+  --color-bg-brand-subtle: var(--color-bg-brand-subtle);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-on-brand: var(--color-text-on-brand);
+
+  --color-border-default: var(--color-border-default);
+
+  --color-action-primary: var(--color-action-primary);
+  --color-action-primary-hover: var(--color-action-primary-hover);
+
+  --color-status-success-bg: var(--color-status-success-bg);
+  --color-status-success-text: var(--color-status-success-text);
+  --color-status-warning-bg: var(--color-status-warning-bg);
+  --color-status-warning-text: var(--color-status-warning-text);
+  --color-status-danger-bg: var(--color-status-danger-bg);
+  --color-status-danger-text: var(--color-status-danger-text);
+  --color-status-info-bg: var(--color-status-info-bg);
+  --color-status-info-text: var(--color-status-info-text);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-full: var(--radius-full);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+}
