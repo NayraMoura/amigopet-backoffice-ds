@@ -1,3 +1,5 @@
+/// <reference types="vite/client" />
+
 import { useEffect } from 'react';
 import { definePreview } from '@storybook/react-vite';
 import addonA11y from '@storybook/addon-a11y';

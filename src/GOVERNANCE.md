@@ -6,12 +6,15 @@ Este documento define as regras de evolução, contribuição e qualidade do Des
 
 - **Mantenedor (Tech Lead / Design System Owner):** Responsável por aprovar novos tokens, componentes, breaking changes e releases.
 - **Contribuidores:** Podem propor novos padrões ou ajustes via Pull Request seguindo o checklist de aceite.
+- **Stakeholders de UX:** Participam da revisão visual e da validação dos estados em Light e Dark Mode.
 
 ## 2. Como Propor Mudanças
 
 1. Verifique se um componente ou token existente já resolve o problema.
 2. Abra uma Issue descrevendo o caso de uso, impacto visual e requisitos de acessibilidade.
-3. Implemente a mudança de forma isolada em `src/design-system/` (sem acoplamento às regras de negócio de `src/features/`).
+3. Registre a decisão no histórico da documentação antes de introduzir um novo padrão.
+4. Implemente a mudança de forma isolada em `src/design-system/` (sem acoplamento às regras de negócio de `src/features/`).
+5. Atualize stories, documentação de API e testes associados.
 
 ## 3. Versionamento Semântico (SemVer)
 
@@ -33,8 +36,11 @@ Seguimos `MAJOR.MINOR.PATCH`:
 
 Um componente só é considerado pronto e aprovado para merge se atender a todos os itens:
 
-- [ ] Consome exclusivamente Tokens Semânticos (zero cores ou espaçamentos hardcoded).
+- [ ] Consome exclusivamente tokens semânticos (zero cores ou espaçamentos hardcoded).
 - [ ] Possui tipagem TypeScript estrita e `forwardRef` quando aplicável.
-- [ ] Possui história no Storybook documentando: **Anatomia, Uso, Quando não usar, Acessibilidade e Exemplos**.
-- [ ] Passa com **0 violações** na aba _Accessibility_ (`@storybook/addon-a11y`) e suporta navegação completa por teclado.
-- [ ] Possui testes unitários passando (`npm run test:run`).
+- [ ] Possui história no Storybook documentando anatomia, uso, estados, acessibilidade e exemplos.
+- [ ] Passa com 0 violações na aba **Accessibility** (`@storybook/addon-a11y`) em Light e Dark Mode.
+- [ ] Mantém navegação completa por teclado e estados de foco/erro/desabilitado.
+- [ ] Possui testes unitários ou de interação passando com `npm run test:run`.
+- [ ] Passa em `npm run lint` e `npm run build`.
+- [ ] Expõe uma API de integração clara e não depende de regras de `src/features/`.
