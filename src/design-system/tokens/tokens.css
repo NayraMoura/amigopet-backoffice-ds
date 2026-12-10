@@ -1,44 +1,57 @@
 :root {
-  --primitive-neutral-0: #ffffff;
-  --primitive-neutral-50: #f8f9fa;
-  --primitive-neutral-100: #f1f5f9;
-  --primitive-neutral-200: #e2e8f0;
-  --primitive-neutral-500: #64748b;
-  --primitive-neutral-600: #475569;
-  --primitive-neutral-900: #111827;
+  --primitive-brand-50: #e7eeee;
+  --primitive-brand-100: #b4caca;
+  --primitive-brand-200: #90b0b0;
+  --primitive-brand-300: #5e8c8c;
+  --primitive-brand-400: #3e7575;
+  --primitive-brand-500: #0e5353;
+  --primitive-brand-600: #0d4c4c;
+  --primitive-brand-700: #0a3b3b;
+  --primitive-brand-800: #082e2e;
+  --primitive-brand-900: #062323;
 
-  --primitive-brand-50: #f0fdfa;
-  --primitive-brand-600: #0f5c5c;
-  --primitive-brand-700: #0b4646;
+  --primitive-neutral-bg-00: #fefefe;
+  --primitive-neutral-50: #fafafa;
+  --primitive-neutral-100: #f0f0f0;
+  --primitive-neutral-200: #e9e9e9;
+  --primitive-neutral-300: #dfdfdf;
+  --primitive-neutral-400: #d9d9d9;
+  --primitive-neutral-500: #cfcfcf;
+  --primitive-neutral-600: #bcbcbc;
+  --primitive-neutral-700: #939393;
+  --primitive-neutral-800: #727272;
+  --primitive-neutral-900: #575757;
+  --primitive-neutral-bg-01: #242424;
+  --primitive-neutral-canvas-dark: #1a1a1a;
+  --primitive-neutral-subtle-dark: #2e2e2e;
 
-  --primitive-success-100: #dcfce7;
-  --primitive-success-700: #15803d;
-  --primitive-warning-100: #fef3c7;
-  --primitive-warning-700: #b45309;
-  --primitive-danger-100: #fee2e2;
-  --primitive-danger-700: #b91c1c;
-  --primitive-info-100: #dbeafe;
-  --primitive-info-700: #1d4ed8;
+  --primitive-success-50: #e9f9ef;
+  --primitive-success-100: #b9eccd;
+  --primitive-success-200: #98e3b4;
+  --primitive-success-700: #158a42;
+  --primitive-success-800: #116b33;
+  --primitive-success-900: #0d5127;
 
-  /* Dark Mode */
-  --primitive-neutral-300: #cbd5e1;
-  --primitive-neutral-400: #94a3b8;
-  --primitive-neutral-700: #334155;
-  --primitive-neutral-800: #1e293b;
-  --primitive-neutral-950: #0b1120;
+  --primitive-warning-50: #f8eee6;
+  --primitive-warning-100: #e8cab3;
+  --primitive-warning-200: #ddb08e;
+  --primitive-warning-700: #803b06;
+  --primitive-warning-800: #632e05;
+  --primitive-warning-900: #4c2304;
 
-  --primitive-brand-400: #2dd4bf;
-  --primitive-brand-500: #14b8a6;
-  --primitive-brand-950: #042f2e;
+  --primitive-danger-50: #f8e8e8;
+  --primitive-danger-100: #e9b9b9;
+  --primitive-danger-200: #df9797;
+  --primitive-danger-700: #831414;
+  --primitive-danger-800: #660f0f;
+  --primitive-danger-900: #4e0c0c;
 
-  --primitive-success-400: #4ade80;
-  --primitive-success-950: #052e16;
-  --primitive-warning-400: #fbbf24;
-  --primitive-warning-950: #451a03;
-  --primitive-danger-400: #f87171;
-  --primitive-danger-950: #450a0a;
-  --primitive-info-400: #60a5fa;
-  --primitive-info-950: #172554;
+  --primitive-info-50: #e8edfb;
+  --primitive-info-100: #b9c8f3;
+  --primitive-info-200: #97aeed;
+  --primitive-info-700: #153799;
+  --primitive-info-800: #102b77;
+  --primitive-info-900: #0c215b;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -52,67 +65,66 @@
   --radius-md: 12px;
   --radius-full: 9999px;
 
-  --shadow-sm: 0 1px 2px 0 rgb(17 24 39 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(17 24 39 / 0.08);
-  --shadow-lg: 0 10px 15px -3px rgb(17 24 39 / 0.1);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.08);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
 
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   --color-bg-canvas: var(--primitive-neutral-50);
-  --color-bg-surface: var(--primitive-neutral-0);
+  --color-bg-surface: var(--primitive-neutral-bg-00);
   --color-bg-subtle: var(--primitive-neutral-100);
   --color-bg-brand-subtle: var(--primitive-brand-50);
 
-  --color-text-primary: var(--primitive-neutral-900);
-  --color-text-secondary: var(--primitive-neutral-600);
-  --color-text-muted: var(--primitive-neutral-500);
-  --color-text-on-brand: var(--primitive-neutral-0);
+  --color-text-primary: var(--primitive-neutral-bg-01);
+  --color-text-secondary: var(--primitive-neutral-900);
+  --color-text-muted: var(--primitive-neutral-800);
+  --color-text-on-brand: var(--primitive-neutral-bg-00);
 
-  --color-border-default: var(--primitive-neutral-200);
+  --color-border-default: var(--primitive-neutral-300);
 
   --color-action-primary: var(--primitive-brand-600);
-  --color-action-primary-hover: var(--primitive-brand-700);
+  --color-action-primary-hover: var(--primitive-brand-800);
 
-  --color-status-success-bg: var(--primitive-success-100);
-  --color-status-success-text: var(--primitive-success-700);
-  --color-status-warning-bg: var(--primitive-warning-100);
+  --color-status-success-bg: var(--primitive-success-50);
+  --color-status-success-text: var(--primitive-success-800);
+  --color-status-warning-bg: var(--primitive-warning-50);
   --color-status-warning-text: var(--primitive-warning-700);
-  --color-status-danger-bg: var(--primitive-danger-100);
+  --color-status-danger-bg: var(--primitive-danger-50);
   --color-status-danger-text: var(--primitive-danger-700);
-  --color-status-info-bg: var(--primitive-info-100);
+  --color-status-info-bg: var(--primitive-info-50);
   --color-status-info-text: var(--primitive-info-700);
 }
 
 [data-theme='dark'] {
-  --color-bg-canvas: var(--primitive-neutral-950);
-  --color-bg-surface: var(--primitive-neutral-900);
-  --color-bg-subtle: var(--primitive-neutral-800);
-  --color-bg-brand-subtle: var(--primitive-brand-950);
+  --color-bg-canvas: var(--primitive-neutral-canvas-dark);
+  --color-bg-surface: var(--primitive-neutral-bg-01);
+  --color-bg-subtle: var(--primitive-neutral-subtle-dark);
+  --color-bg-brand-subtle: var(--primitive-brand-900);
 
-  --color-text-primary: var(--primitive-neutral-50);
-  --color-text-secondary: var(--primitive-neutral-300);
-  --color-text-muted: var(--primitive-neutral-400);
-  --color-text-on-brand: var(--primitive-brand-950);
+  --color-text-primary: var(--primitive-neutral-bg-00);
+  --color-text-secondary: var(--primitive-neutral-500);
+  --color-text-muted: var(--primitive-neutral-700);
+  --color-text-on-brand: var(--primitive-brand-900);
 
-  --color-border-default: var(--primitive-neutral-700);
+  --color-border-default: var(--primitive-neutral-900);
 
-  --color-action-primary: var(--primitive-brand-500);
-  --color-action-primary-hover: var(--primitive-brand-400);
+  --color-action-primary: var(--primitive-brand-200);
+  --color-action-primary-hover: var(--primitive-brand-100);
 
-  --color-status-success-bg: var(--primitive-success-950);
-  --color-status-success-text: var(--primitive-success-400);
-  --color-status-warning-bg: var(--primitive-warning-950);
-  --color-status-warning-text: var(--primitive-warning-400);
-  --color-status-danger-bg: var(--primitive-danger-950);
-  --color-status-danger-text: var(--primitive-danger-400);
-  --color-status-info-bg: var(--primitive-info-950);
-  --color-status-info-text: var(--primitive-info-400);
+  --color-status-success-bg: var(--primitive-success-900);
+  --color-status-success-text: var(--primitive-success-100);
+  --color-status-warning-bg: var(--primitive-warning-900);
+  --color-status-warning-text: var(--primitive-warning-100);
+  --color-status-danger-bg: var(--primitive-danger-900);
+  --color-status-danger-text: var(--primitive-danger-100);
+  --color-status-info-bg: var(--primitive-info-900);
+  --color-status-info-text: var(--primitive-info-100);
 
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.35);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.45);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.55);
 }
-
 @theme inline {
   --font-sans: var(--font-sans);
 

@@ -1,1 +1,8 @@
-export { Card, CardHeader, CardTitle, CardDescription, CardContent } from './Card';
+export {
+  Card,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+  CardContent,
+  type CardTitleProps,
+} from './Card';

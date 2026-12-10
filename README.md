@@ -1,75 +1,51 @@
-# React + TypeScript + Vite
+# Amigo Pet — Backoffice Design System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Design System e aplicação de demonstração (Backoffice Operacional) do **Amigo Pet**, construído com **React, TypeScript, Tailwind CSS v4, Radix UI e Storybook**, seguindo critérios de acessibilidade **WCAG AA** e arquitetura de tokens em duas camadas (Primitivos → Semânticos com suporte a Light e Dark Mode).
 
-Currently, two official plugins are available:
+- **Figma (Foundations, Tokens e Protótipo):** `[COLE_AQUI_O_LINK_DO_FIGMA]`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 1. Foundations e Tokens
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Os tokens estão centralizados em `src/design-system/tokens/tokens.css` (sincronizados a partir do `variables.json` exportado do Figma) e tipados em `tokens.ts`:
 
-## Expanding the ESLint configuration
+- **Foundations:** paleta de 6 famílias (`Brand`, `Neutral`, `Success`, `Warning`, `Danger`, `Info`), tipografia `Inter`, escala de espaçamento em múltiplos de `4px`, raios de borda (`6px`, `12px`, `full`) e 3 níveis de elevação.
+- **Tokens Semânticos (Aliases):** mapeamento desacoplado (`--color-bg-canvas`, `--color-bg-surface`, `--color-action-primary`, status, etc.) que permite alternar instantaneamente entre **Light Mode** e **Dark Mode** via atributo `data-theme="dark"` na tag `<html>`.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 2. Componentes Entregues
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Todos os componentes obrigatórios (e 2 adicionais usados no Backoffice) estão em `src/design-system/components/` com documentação interativa no Storybook:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- **Obrigatórios:** `Button`, `Input`, `Checkbox` (Radix UI), `Card`, `Alert`
+- **Extras do domínio:** `Badge`, `Select` (Radix UI)
+- **Hook de Tema:** `useTheme` (alternância Light/Dark com persistência em `localStorage`)
 
-```
+---
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 3. Instalação e Como Rodar
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Pré-requisitos
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Node.js 18+ e npm
 
+### Comandos
+
+```bash
+# 1. Instalar dependências
+npm install
+
+# 2. Rodar a interface demo (Backoffice)
+npm run dev
+# Acesse: http://localhost:5173
+
+# 3. Rodar a documentação interativa (Storybook)
+npm run storybook
+# Acesse: http://localhost:6006
+
+# 4. Validar builds de produção
+npm run build
+npm run build-storybook
 ```
